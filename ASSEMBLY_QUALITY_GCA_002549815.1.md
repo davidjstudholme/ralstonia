@@ -4,7 +4,7 @@
 
 **Record date:** 19 August 2026. **Status:** evidence submitted to the GenBank submissions team; the subsequent outcome has not been established in this record.
 
-This note summarises correspondence from David J. Studholme to GenBank regarding a request to suppress a potentially chimeric public genome assembly. It records the reported observations and working explanation, not a finding of misconduct or proof of the assembly method.
+This note documents evidence submitted to GenBank regarding a potentially chimeric public genome assembly. It records the reported observations and working explanation, not a finding of misconduct or proof of the assembly method.
 
 ## Assembly background
 
@@ -24,7 +24,7 @@ The strain is mentioned in [this publication](https://doi.org/10.1007/s40858-018
 
 ### 1. Unexpected assembly contiguity
 
-The reported complete-genome assembly level is unusual for a short-read-only RSSC assembly because repeats can prevent unambiguous resolution of chromosomes and other replicons. The correspondence noted that ordinary short-read assemblies of these bacteria are often fragmented, giving approximately 147 contigs or scaffolds as an illustrative comparison.
+The reported complete-genome assembly level is unusual for a short-read-only RSSC assembly because repeats can prevent unambiguous resolution of chromosomes and other replicons. The historical assessment noted that ordinary short-read assemblies of these bacteria are often fragmented, giving approximately 147 contigs or scaffolds as an illustrative comparison.
 
 This observation raises a question about the assembly or scaffolding procedure; it does not by itself demonstrate that a complete short-read assembly is impossible or that reference sequence was incorporated. A [related publication by the same authors](https://doi.org/10.1128/genomea.00982-17) describes reference-guided assembly, but is not direct evidence of the method used for RS 489.
 
@@ -32,13 +32,13 @@ This observation raises a question about the assembly or scaffolding procedure; 
 
 The phylogenomic analysis described in the correspondence placed RS 489 in phylotype IIA, consistent with its published designation. However, the reported Proksee comparative visualisation showed substantially more complete alignment coverage of the assembly by phylotype IIB genomes than by the phylotype IIA genomes examined.
 
-Accessory genome variation is expected in bacteria, but the reported combination of regions characteristic of IIB and generally absent from IIA was considered unusual given the phylogenomic placement. The correspondence regarded this pattern as evidence consistent with a potentially chimeric assembly.
+Accessory genome variation is expected in bacteria, but the reported combination of regions characteristic of IIB and generally absent from IIA was considered unusual given the phylogenomic placement. The assessment regarded this pattern as evidence consistent with a potentially chimeric assembly.
 
 The historical accession is present in the repository's [accession-labelled FastTree tree](03_workdir/results/trees/Ralstonia_fasttree_using_GCAs_all.fasttree) and the [genome label mapping](01_genome_assemblies/genomes.txt). These links establish the presence of the accession in the historical records; they are not independent verification of the reported Proksee observations.
 
 ### 3. Proposed explanation: reference-derived sequence incorporation
 
-The working hypothesis in the correspondence was that reference-guided assembly or gap filling using a phylotype IIB reference might have introduced sequence not supported by the original RS 489 reads. The correspondence referred to the general distinction between representing unresolved sequence as Ns and filling gaps with reference-derived sequence, citing [RagTag](https://github.com/malonge/RagTag) as an illustration of the concept.
+The working hypothesis is that reference-guided assembly or gap filling using a phylotype IIB reference might have introduced sequence not supported by the original RS 489 reads. The assessment distinguishes the general distinction between representing unresolved sequence as Ns and filling gaps with reference-derived sequence, citing [RagTag](https://github.com/malonge/RagTag) as an illustration of the concept.
 
 This is a hypothesis about the observed discordance. Neither the use of RagTag nor the identity of a specific reference sequence was established. Other explanations, including biological accessory genome variation, sample identity problems and alternative assembly artefacts, remain possible.
 
@@ -50,7 +50,7 @@ The supplied correspondence does not establish that GenBank subsequently confirm
 
 ## Evidence archive and limitations
 
-The original email refers to three embedded figures: a phylogenomic tree, a Proksee comparison and an illustration of reference-guided patching. The image files were not supplied with the text used to prepare this note. They are therefore not reproduced here. The exact comparison inputs, figure files and any subsequent correspondence should be retained with this record when available and appropriate for public release.
+The chromosome alignment comparison provides qualitative evidence of discordant coverage. The exact comparison inputs and quantitative alignment statistics remain to be reconciled.
 
 The historical inventories and analysis files have not been altered. This note flags the assembly for caution in interpretation; it does not establish a definitive exclusion or change the underlying scientific results.
 
@@ -61,6 +61,6 @@ The historical inventories and analysis files have not been altered. This note f
 - NCBI assembly record: https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002549815.1/
 - RagTag project (conceptual illustration): https://github.com/malonge/RagTag
 
-## Additional figure evidence supplied December 2026
+## Chromosome alignment comparison
 
-The author-provided one-slide presentation `dodgy-assembly.pptx` shows a chromosome comparison for Rs 489. The accession legend includes GCA_002549815.1, GCA_002501565.1, GCA_001299555.1, GCA_001644805.2, GCA_054881635.1, GCA_054882405.1, GCA_054882375.1 and GCA_054882395.1. Two blue comparison tracks are nearly continuous, whereas four pale-green tracks exhibit repeated gaps. This is visual evidence consistent with the discordance described above, not quantitative alignment statistics or proof of the assembly mechanism. The slide is now available to the author; the original figure is not reproduced in this repository update.
+A chromosome comparison for Rs 489 illustrates the reported coverage discordance. The accession legend includes GCA_002549815.1, GCA_002501565.1, GCA_001299555.1, GCA_001644805.2, GCA_054881635.1, GCA_054882405.1, GCA_054882375.1 and GCA_054882395.1. Two blue comparison tracks are nearly continuous, whereas four pale-green tracks exhibit repeated gaps. This is visual evidence consistent with the discordance described above, not quantitative alignment statistics or proof of the assembly mechanism. The figure asset has been extracted separately; direct embedding is pending transfer of the image files.

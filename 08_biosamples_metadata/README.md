@@ -24,3 +24,5 @@ Source: [commands.txt](commands.txt). This is a historical record; execution and
 ## Historical census interpretation
 
 See [August 2026 genome census](../GENOME_CENSUS_2026.md) for verified spreadsheet counts, the unresolved NCPPB count discrepancy and strain-versus-assembly barcode provenance.
+
+The [census documentation](../GENOME_CENSUS_2026.md#additional-genome-metadata-inventories) also describes two additional assembly metadata exports and a separate isolate inventory. Their scope, record counts and identifiers are distinct from the August BioSample-based census.
