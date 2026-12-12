@@ -14,3 +14,9 @@ This directory preserves metadata snapshots, audit records and mappings relating
 ## Provenance and interpretation
 
 This is a research record, not an independently validated diagnostic resource. Preserve original sample identifiers, versioned accessions and retrieval dates. Missing records do not establish biological absence. Consult the repository overview for research context.
+
+## Recorded procedure
+
+The recorded EDirect query retrieves BioSample UIDs and XML for NCBI taxonomy identifier 3116862 and descendants. The record includes count checks and Perl-based parsing, assembly-link retrieval, reconciliation with PhytoBacExplorer, and mapping of NCPPB strains to BioSamples. The dated census is a historical snapshot; absence from the mapping is not proof that a strain has never been sequenced.
+
+Source: [commands.txt](commands.txt). This is a historical record; execution and outputs have not been independently validated.

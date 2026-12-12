@@ -27,3 +27,9 @@ GCA_002549815.1 (RS 489 / CNPH-RS 489) appears in both accession inventories and
 - [Additional genome metadata](../99_genomes_metadata/)
 
 The recorded commands reflect a historical software environment. The presence of an accession in a list does not establish current availability, quality or suitability for reuse.
+
+## Recorded procedure
+
+The command record downloads the accession inventory from NCBI Datasets, extracts the archive, and creates informative symbolic links using the retained genome-name mapping. The links are aliases, not modified genome sequences.
+
+Source: [commands.sh](commands.sh). This is a historical record; execution and outputs have not been independently validated.
