@@ -1,41 +1,29 @@
-# NCBI Datasets
+# Genome assembly inventory and acquisition records
 
-https://www.ncbi.nlm.nih.gov/datasets
+[Repository overview](../README.md)
 
-This zip archive contains an NCBI Datasets Data Package.
+This directory preserves historical genome inventories and records used in comparative genomic studies of the *Ralstonia solanacearum* species complex.
 
-NCBI Datasets Data Packages can include sequence, annotation and other data files, and metadata in one or more data report files.
-Data report files are in JSON Lines format.
+## Files
 
----
-## FAQs
-### Where is the data I requested?
+| File | Purpose |
+| --- | --- |
+| [assembly_accessions.txt](assembly_accessions.txt) | Historical list of assembly accessions |
+| [assembly_accessions_all_RSc.txt](assembly_accessions_all_RSc.txt) | Broader RSSC accession inventory |
+| [genomes.txt](genomes.txt) | Assembly accession-to-genome label mapping |
+| [commands.sh](commands.sh) | Historical NCBI Datasets acquisition record |
+| [rename_files.pl](rename_files.pl) | Historical genome naming utility |
+| [SAGenomes](SAGenomes/) | Additional retained genome-related records |
 
-Your data is in the subdirectory `ncbi_dataset/data/` contained within this zip archive.
+## Assembly-quality flag
 
-### I still can't find my data, can you help?
+GCA_002549815.1 (RS 489 / CNPH-RS 489) appears in both accession inventories and is mapped to RS 489 in the genome label file. It was the subject of a request for GenBank review in August 2026. Read the [assembly-quality evidence record](../ASSEMBLY_QUALITY_GCA_002549815.1.md) before interpreting results involving this accession. Historical input lists are preserved unchanged for provenance; they should not be assumed to represent an independently validated set.
 
-We have identified a bug affecting Mac Safari users. When downloading data from the NCBI Datasets web interface, you may see only this README file after the download has completed (while other files appear to be missing).
-As a workaround to prevent this issue from recurring, we recommend disabling automatic zip archive extraction in Safari until Apple releases a bug fix.
-For more information, visit:
-https://www.ncbi.nlm.nih.gov/datasets/docs/reference-docs/mac-zip-bug/
+## Related records
 
-### How do I work with JSON Lines data reports?
+- [Earlier comparative analyses](../03_workdir/)
+- [Renamed comparative analyses](../05_workdir_renamed/)
+- [BioSample reconciliation](../08_biosamples_metadata/)
+- [Additional genome metadata](../99_genomes_metadata/)
 
-Visit our JSON Lines data report documentation page:
-https://www.ncbi.nlm.nih.gov/datasets/docs/v2/tutorials/working-with-jsonl-data-reports/
-
-### What is NCBI Datasets?
-
-NCBI Datasets is a resource that lets you easily gather data from across NCBI databases. Find and download gene, transcript, protein and genome sequences, annotation and metadata.
-
-### Where can I find NCBI Datasets documentation?
-
-Visit the NCBI Datasets documentation pages:
-https://www.ncbi.nlm.nih.gov/datasets/docs/
-
----
-
-National Center for Biotechnology Information
-National Library of Medicine
-info@ncbi.nlm.nih.gov
+The recorded commands reflect a historical software environment. The presence of an accession in a list does not establish current availability, quality or suitability for reuse.
