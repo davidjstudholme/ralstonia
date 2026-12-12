@@ -22,7 +22,7 @@ This repository documents comparative genomic research on the *Ralstonia solanac
 
 ## Assembly reliability matters
 
-In August 2026, a concern about the assembly GCA_002549815.1 was referred to GenBank. The strain is reported to belong to phylotype IIA, but its assembled gene content was reported to resemble phylotype IIB genomes unusually closely. Reference-derived sequence incorporation is a proposed explanation, not a demonstrated assembly history. See the [dated evidence record](ASSEMBLY_QUALITY_GCA_002549815.1.md) for the observations, alternative explanations and status of the correspondence.
+In August 2026, a concern about the assembly GCA_002549815.1 was referred to GenBank. The strain is reported to belong to phylotype IIA, but its assembled gene content was reported to resemble phylotype IIB genomes unusually closely. Reference-derived sequence incorporation is a proposed explanation, not a demonstrated assembly history. See the [dated evidence record](ASSEMBLY_QUALITY_GCA_002549815.1.md) for the comparative chromosome figure, accession legend, observations, alternative explanations and status of the investigation.
 
 The accession is retained in the historical inventories and tree. Its inclusion is not an endorsement of assembly quality. Treat it as a flagged record when interpreting comparative results.
 
@@ -39,6 +39,6 @@ These are separate projects. Shared strain identifiers do not establish sequence
 
 ## Genome census, taxonomy and new genome resources
 
-- [August 2026 genome census and additional metadata inventories](GENOME_CENSUS_2026.md)
-- [Taxonomy and nomenclature](TAXONOMY_NOTES.md)
+- [August 2026 genome census, phylogenomic figures and additional metadata inventories](GENOME_CENSUS_2026.md)
+- [Taxonomy and nomenclature, with classification diagrams](TAXONOMY_NOTES.md)
 - [NCPPB Ralstonia syzygii genome resources](RALSTONIA_SYZYGII_GENOMES.md)
