@@ -42,7 +42,19 @@ The historical phylogenomic analysis comprises earlier trees of 1,132 NCBI genom
 - [All GenBank assemblies](https://itol.embl.de/tree/14417323151201081780148809)
 - [Complete genomes](https://itol.embl.de/tree/14417323152125251778653109)
 
-These are earlier analysis snapshots, not the August census itself. See [taxonomy discussion](TAXONOMY_NOTES.md).
+### All GenBank assemblies
+
+![Phylogeny of 1,132 RSSC genome assemblies](docs/figures/rssc-all-genbank-tree.png)
+
+**Figure 1.** Historical phylogenomic tree of 1,132 NCBI genome assemblies. [Interactive tree in iTOL](https://itol.embl.de/tree/14417323151201081780148809).
+
+### Complete genomes
+
+![Phylogeny of 243 complete RSSC genomes](docs/figures/rssc-complete-genomes-tree.png)
+
+**Figure 2.** Historical phylogenomic tree restricted to 243 assemblies classified as complete genomes. [Interactive tree in iTOL](https://itol.embl.de/tree/14417323152125251778653109).
+
+These are earlier analysis snapshots, not the August census itself. The different sample sets should be considered when comparing the trees. See [taxonomy and nomenclature](TAXONOMY_NOTES.md).
 
 ## Additional genome metadata inventories
 
