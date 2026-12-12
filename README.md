@@ -36,3 +36,9 @@ This repository is a working scientific record, not an approved diagnostic proto
 - [Central bacterial genome assembly catalogue](https://github.com/davidjstudholme/assembling-bacterial-genomes)
 
 These are separate projects. Shared strain identifiers do not establish sequence equivalence.
+
+## Genome census, taxonomy and new genome resources
+
+- [August 2026 genome census and metadata reconciliation](GENOME_CENSUS_2026.md)
+- [Taxonomic revision discussion notes](TAXONOMY_NOTES.md)
+- [NCPPB Ralstonia syzygii genome resources](RALSTONIA_SYZYGII_GENOMES.md)

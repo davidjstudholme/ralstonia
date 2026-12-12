@@ -20,3 +20,7 @@ This is a research record, not an independently validated diagnostic resource. P
 The recorded EDirect query retrieves BioSample UIDs and XML for NCBI taxonomy identifier 3116862 and descendants. The record includes count checks and Perl-based parsing, assembly-link retrieval, reconciliation with PhytoBacExplorer, and mapping of NCPPB strains to BioSamples. The dated census is a historical snapshot; absence from the mapping is not proof that a strain has never been sequenced.
 
 Source: [commands.txt](commands.txt). This is a historical record; execution and outputs have not been independently validated.
+
+## Historical census interpretation
+
+See [August 2026 genome census](../GENOME_CENSUS_2026.md) for verified spreadsheet counts, the unresolved NCPPB count discrepancy and strain-versus-assembly barcode provenance.
