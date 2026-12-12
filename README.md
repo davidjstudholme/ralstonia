@@ -1,25 +1,38 @@
-# Genome-based research on Ralstonia diagnostics
+# Comparative genomics and genome quality assessment of the *Ralstonia solanacearum* species complex
 
-This repository documents research on the Ralstonia solanacearum species complex (RSSC), including genome metadata, comparative analyses and exploratory diagnostic research.
+This repository documents comparative genomic research on the *Ralstonia solanacearum* species complex (RSSC), with an emphasis on genome provenance, phylogenomic interpretation, culture collection metadata and the reliability of public genome assemblies for downstream research, including exploratory diagnostics.
 
-## Repository organisation
+## Research questions
 
-| Directory | Scope |
+- How do public genome assemblies relate to established phylogenomic groupings and culture collection records?
+- Which assembly-quality or metadata problems could compromise comparative interpretations?
+- How can the provenance of historical analyses be made transparent and reproducible?
+
+## Start here
+
+| Resource | Contents |
 | --- | --- |
-| [01_genome_assemblies](01_genome_assemblies/) | Genome inventory and acquisition records |
-| [03_workdir](03_workdir/) and [04_phame](04_phame/) | Historical comparative analysis records |
-| [05_workdir_renamed](05_workdir_renamed/) and [06_phame_renamed](06_phame_renamed/) | Subsequent comparative analysis records |
-| [07_dipper2](07_dipper2/) | Exploratory diagnostic research records |
-| [08_biosamples_metadata](08_biosamples_metadata/) | Metadata and culture collection reconciliation |
-| [99_genomes_metadata](99_genomes_metadata/) | Additional genome metadata |
+| [Genome acquisition and inventory](01_genome_assemblies/README.md) | Accession lists, genome labels and recorded acquisition methods |
+| [Assembly-quality case study: GCA_002549815.1](ASSEMBLY_QUALITY_GCA_002549815.1.md) | Evidence submitted to GenBank on 19 August 2026 concerning a potentially chimeric assembly of strain CNPH-RS 489 |
+| [Historical comparative analysis](03_workdir/) / [PhaME records](04_phame/) | Earlier working records and phylogenomic analyses |
+| [Renamed comparative analysis](05_workdir_renamed/) / [PhaME records](06_phame_renamed/) | Subsequent analyses using revised identifiers |
+| [Exploratory diagnostic research](07_dipper2/) | Historical research records, not validated diagnostic assays |
+| [BioSample and culture collection reconciliation](08_biosamples_metadata/) | Metadata snapshots, identifiers and audit records |
+| [Additional genome metadata](99_genomes_metadata/) | Supplementary genome metadata |
+
+## Assembly reliability matters
+
+In August 2026, a concern about the assembly GCA_002549815.1 was referred to GenBank. The strain is reported to belong to phylotype IIA, but its assembled gene content was reported to resemble phylotype IIB genomes unusually closely. Reference-derived sequence incorporation is a proposed explanation, not a demonstrated assembly history. See the [dated evidence record](ASSEMBLY_QUALITY_GCA_002549815.1.md) for the observations, alternative explanations and status of the correspondence.
+
+The accession is retained in the historical inventories and tree. Its inclusion is not an endorsement of assembly quality. Treat it as a flagged record when interpreting comparative results.
 
 ## Scope and limitations
 
-This is a research repository, not an approved diagnostic protocol. Computational predictions require independent validation before diagnostic use. Taxonomic labels, BioSample registrations and assembly records are distinct forms of evidence. Metadata snapshots may become outdated, and missing records do not establish biological absence.
+This repository is a working scientific record, not an approved diagnostic protocol or a curated reference database. Taxonomic assignments, culture collection identifiers, BioSample registrations and genome deposits are distinct forms of evidence. Preserve exact accession versions and dates when citing records. Computational results require independent interpretation and validation.
 
 ## Related research
 
 - [Plant Health Risk Register bacterial genome resource](https://github.com/davidjstudholme/phrr-bacterial-genome-sequencing)
 - [Central bacterial genome assembly catalogue](https://github.com/davidjstudholme/assembling-bacterial-genomes)
 
-The related resources are separate projects; verify sample identity and assembly versions before comparing records.
+These are separate projects. Shared strain identifiers do not establish sequence equivalence.
