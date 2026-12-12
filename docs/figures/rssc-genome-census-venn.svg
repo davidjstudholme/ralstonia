@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="420" viewBox="0 0 680 420" role="img" aria-labelledby="title desc">
+<title id="title">Overlap of NCBI and PhytoBacExplorer BioSample records</title>
+<desc id="desc">NCBI only: 719; both: 565; PhytoBacExplorer only: 936. Union: 2220 BioSamples. August 2026 census.</desc>
+<rect x="0" y="0" width="680" height="420" rx="12" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172b3a" text-anchor="middle">
+<text x="340" y="34" font-size="21" font-weight="700">RSSC genome census</text>
+<text x="340" y="57" font-size="14" fill="#52616b">August 2026 · 2,220 distinct BioSample identifiers</text>
+<text x="215" y="88" font-size="17" font-weight="700" fill="#21598b">NCBI</text>
+<text x="215" y="108" font-size="13" fill="#21598b">1,284 BioSamples</text>
+<text x="478" y="88" font-size="17" font-weight="700" fill="#286b55">PhytoBacExplorer</text>
+<text x="478" y="108" font-size="13" fill="#286b55">1,501 BioSamples</text>
+<circle cx="260" cy="231" r="125" fill="#75b7e6" fill-opacity="0.55" stroke="#3778a7" stroke-width="2"/>
+<circle cx="386.3006" cy="231" r="135.1506" fill="#77c5a6" fill-opacity="0.55" stroke="#36836c" stroke-width="2"/>
+<g font-size="28" font-weight="700">
+<text x="193.08" y="224">719</text>
+<text x="318.08" y="224">565</text>
+<text x="453.23" y="224">936</text>
+</g>
+<g font-size="13">
+<text x="193.08" y="245">NCBI only</text>
+<text x="318.08" y="245">Both</text>
+<text x="453.23" y="245">PhytoBacExplorer</text><text x="453.23" y="261">only</text>
+</g>
+<text x="340" y="400" font-size="12" fill="#52616b">Areas proportional to BioSample counts</text>
+</g>
+</svg>

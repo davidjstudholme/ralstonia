@@ -11,6 +11,10 @@ The August census compared NCBI and PhytoBacExplorer using BioSample identifiers
 | PhytoBacExplorer only | 936 |
 | Total | 2220 |
 
+![Area-proportional Venn diagram of NCBI and PhytoBacExplorer BioSample records: 719 NCBI only, 565 shared, 936 PhytoBacExplorer only.](docs/figures/rssc-genome-census-venn.svg)
+
+**Figure 1.** Overlap between the two genome resources in the August 2026 census, matched by BioSample identifier. NCBI contains 1,284 mapped BioSamples and PhytoBacExplorer 1,501, with 565 shared and 2,220 in the union. Circle and overlap areas are proportional to the counts; shared identifiers do not necessarily imply identical assembly sequences.
+
 Of the 1,284 rows with an NCBI assembly identifier, 1,149 carry GCF prefixes and 135 carry GCA prefixes. These are counts of mapped records, not independent proof of 2,220 distinct biological strains or sequence-distinct assemblies.
 
 ## NCPPB reconciliation
@@ -46,13 +50,13 @@ The historical phylogenomic analysis comprises earlier trees of 1,132 NCBI genom
 
 ![Phylogeny of 1,132 RSSC genome assemblies](docs/figures/rssc-all-genbank-tree.png)
 
-**Figure 1.** Historical phylogenomic tree of 1,132 NCBI genome assemblies. [Interactive tree in iTOL](https://itol.embl.de/tree/14417323151201081780148809).
+**Figure 2.** Historical phylogenomic tree of 1,132 NCBI genome assemblies. [Interactive tree in iTOL](https://itol.embl.de/tree/14417323151201081780148809).
 
 ### Complete genomes
 
 ![Phylogeny of 243 complete RSSC genomes](docs/figures/rssc-complete-genomes-tree.png)
 
-**Figure 2.** Historical phylogenomic tree restricted to 243 assemblies classified as complete genomes. [Interactive tree in iTOL](https://itol.embl.de/tree/14417323152125251778653109).
+**Figure 3.** Historical phylogenomic tree restricted to 243 assemblies classified as complete genomes. [Interactive tree in iTOL](https://itol.embl.de/tree/14417323152125251778653109).
 
 These are earlier analysis snapshots, not the August census itself. The different sample sets should be considered when comparing the trees. See [taxonomy and nomenclature](TAXONOMY_NOTES.md).
 
