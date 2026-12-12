@@ -60,3 +60,7 @@ The historical inventories and analysis files have not been altered. This note f
 - Related reference-guided assembly publication: https://doi.org/10.1128/genomea.00982-17
 - NCBI assembly record: https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002549815.1/
 - RagTag project (conceptual illustration): https://github.com/malonge/RagTag
+
+## Additional figure evidence supplied December 2026
+
+The author-provided one-slide presentation `dodgy-assembly.pptx` shows a chromosome comparison for Rs 489. The accession legend includes GCA_002549815.1, GCA_002501565.1, GCA_001299555.1, GCA_001644805.2, GCA_054881635.1, GCA_054882405.1, GCA_054882375.1 and GCA_054882395.1. Two blue comparison tracks are nearly continuous, whereas four pale-green tracks exhibit repeated gaps. This is visual evidence consistent with the discordance described above, not quantitative alignment statistics or proof of the assembly mechanism. The slide is now available to the author; the original figure is not reproduced in this repository update.
