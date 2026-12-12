@@ -8,9 +8,13 @@ The historical classification associates R. solanacearum with phylotype II (IIA,
 
 ## Species, phylotypes and sequevars
 
-![Historical species–phylotype–sequevar hierarchy](docs/figures/species-phylotype-sequevar-hierarchy.png)
+| Species | Historical phylotypes | Subdivisions |
+| --- | --- | --- |
+| *R. solanacearum* | II | IIA, IIB, IIC |
+| *R. pseudosolanacearum* | I, III | — |
+| *R. syzygii* | IV | — |
 
-**Figure 1.** Hierarchical representation of historical RSSC classifications, illustrating the relationships between species, phylotypes and sequevar labels. The hierarchy records historical nomenclature rather than proposing a revised classification.
+Sequevar designations provide an additional classification within this framework. Numerical labels can be ambiguous without their phylotype and publication context, as illustrated below.
 
 ## Sequevar numbering conflicts
 
@@ -18,7 +22,7 @@ A comparison of historical labels reveals conflicting sequevar numbers across ph
 
 ![Graph of relationships between phylotypes and sequevar numbers](docs/figures/sequevar-phylotype-graph.png)
 
-**Figure 2.** Graph of historical phylotype–sequevar associations. Shared numerical labels illustrate nomenclatural ambiguity; connections do not by themselves establish evolutionary relationships or gene transfer.
+**Figure 1.** Graph of historical phylotype–sequevar associations. Shared numerical labels illustrate nomenclatural ambiguity; connections do not by themselves establish evolutionary relationships or gene transfer.
 
 ## Conceptual distinctions
 
