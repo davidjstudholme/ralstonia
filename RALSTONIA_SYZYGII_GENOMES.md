@@ -2,7 +2,7 @@
 
 [Repository overview](README.md)
 
-Historical account from author correspondence dated 21 October 2026 and the 4 November presentation. Long- and short-read sequencing was reported for the four newly released assemblies. Release status and assembly levels are as reported at that time, not independently verified current database values.
+Historical genome release record, dated 21 October 2026. Long- and short-read sequencing was reported for the four newly released assemblies. Release status and assembly levels are as recorded at that time, not independently verified current database values.
 
 | Strain | Subspecies | BioSample | WGS master | GCA assembly | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -15,12 +15,12 @@ Historical account from author correspondence dated 21 October 2026 and the 4 No
 | NCPPB 3728 | celebesensis | SAMN42180106 | — | [GCA_041228115.3](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_041228115.3/) | Complete genome; 3 reported chromosomes |
 | NCPPB 3726 | celebesensis | SAMN42180104 | — | — | Sequenced; complete assembly not achieved in reported work |
 
-The earlier three complete assemblies belong to [PRJNA1130007](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1130007). The BioSample for 3726 is also present in the August mapping workbook. Chromosome counts reproduce the correspondence's field label and do not establish biological replicon classification.
+The earlier three complete assemblies belong to [PRJNA1130007](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1130007). The BioSample for 3726 is also present in the August mapping workbook. Chromosome counts reproduce the source inventory's field label and do not establish biological replicon classification.
 
 ## Extrachromosomal sequence observations
 
-The correspondence reports four linear phage-like sequences: [CP168753.1](https://www.ncbi.nlm.nih.gov/nuccore/CP168753.1), [CP169243.1](https://www.ncbi.nlm.nih.gov/nuccore/CP169243.1), [CP168750.1](https://www.ncbi.nlm.nih.gov/nuccore/CP168750.1), [CP168749.1](https://www.ncbi.nlm.nih.gov/nuccore/CP168749.1).
+The genome records include four linear phage-like sequences: [CP168753.1](https://www.ncbi.nlm.nih.gov/nuccore/CP168753.1), [CP169243.1](https://www.ncbi.nlm.nih.gov/nuccore/CP169243.1), [CP168750.1](https://www.ncbi.nlm.nih.gov/nuccore/CP168750.1), [CP168749.1](https://www.ncbi.nlm.nih.gov/nuccore/CP168749.1).
 
-Two small circular plasmid records were also reported: [JCEYSL010000004.1](https://www.ncbi.nlm.nih.gov/nuccore/JCEYSL010000004.1) and [JCEYSM010000003.1](https://www.ncbi.nlm.nih.gov/nuccore/JCEYSM010000003.1). These observations motivate comparative studies of extrachromosomal diversity; topology, biological function and host range should not be inferred solely from sequence annotation. The correspondence does not establish prevalence across the species complex.
+Two small circular plasmid records were also reported: [JCEYSL010000004.1](https://www.ncbi.nlm.nih.gov/nuccore/JCEYSL010000004.1) and [JCEYSM010000003.1](https://www.ncbi.nlm.nih.gov/nuccore/JCEYSM010000003.1). These observations motivate comparative studies of extrachromosomal diversity; topology, biological function and host range should not be inferred solely from sequence annotation. These observations do not establish prevalence across the species complex.
 
 Related assembly provenance: [central bacterial genome assembly catalogue](https://github.com/davidjstudholme/assembling-bacterial-genomes).

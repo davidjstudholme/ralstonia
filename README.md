@@ -39,6 +39,6 @@ These are separate projects. Shared strain identifiers do not establish sequence
 
 ## Genome census, taxonomy and new genome resources
 
-- [August 2026 genome census and metadata reconciliation](GENOME_CENSUS_2026.md)
-- [Taxonomic revision discussion notes](TAXONOMY_NOTES.md)
+- [August 2026 genome census and additional metadata inventories](GENOME_CENSUS_2026.md)
+- [Taxonomy and nomenclature](TAXONOMY_NOTES.md)
 - [NCPPB Ralstonia syzygii genome resources](RALSTONIA_SYZYGII_GENOMES.md)
