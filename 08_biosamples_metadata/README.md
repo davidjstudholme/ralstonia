@@ -1,0 +1,16 @@
+# BioSample and culture collection metadata
+
+[Repository overview](../README.md)
+
+This directory preserves metadata snapshots, audit records and mappings relating culture collection identifiers to public database records. Registration, sequencing and assembly deposition are separate types of evidence.
+
+## Related records
+
+- [Dated assembly metadata snapshot](RSSC-assemblies-13-august-2026.tsv)
+- [NCPPB-to-BioSample mapping](mapping-ncppb-to-biosamples.tsv)
+- [NCPPB metadata](ncppb-metadata.tsv)
+- [Additional genome metadata](../99_genomes_metadata/)
+
+## Provenance and interpretation
+
+This is a research record, not an independently validated diagnostic resource. Preserve original sample identifiers, versioned accessions and retrieval dates. Missing records do not establish biological absence. Consult the repository overview for research context.
