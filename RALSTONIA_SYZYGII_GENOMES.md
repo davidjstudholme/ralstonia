@@ -24,3 +24,14 @@ The genome records include four linear phage-like sequences: [CP168753.1](https:
 Two small circular plasmid records were also reported: [JCEYSL010000004.1](https://www.ncbi.nlm.nih.gov/nuccore/JCEYSL010000004.1) and [JCEYSM010000003.1](https://www.ncbi.nlm.nih.gov/nuccore/JCEYSM010000003.1). These observations motivate comparative studies of extrachromosomal diversity; topology, biological function and host range should not be inferred solely from sequence annotation. These observations do not establish prevalence across the species complex.
 
 Related assembly provenance: [central bacterial genome assembly catalogue](https://github.com/davidjstudholme/assembling-bacterial-genomes).
+
+## Exeter sequencing QC
+
+[Exeter project 12037](https://github.com/davidjstudholme/assembling-bacterial-genomes/tree/main/exeter-12037-12297) reports the following values for numeric labels matching these collection numbers. The links are provisional. The reports alone cannot tie a read set to a specific deposited assembly.
+
+| NCPPB number | Raw Illumina R1 (million) | Q30 bases after filtering (%) | Nanopore yield (Mb) | Read N50 (bp) |
+| --- | ---: | ---: | ---: | ---: |
+| 3219 | 11.2 | 97.3 | 3192 | 6454 |
+| 3445 | 12.6 | 97.2 | 2276 | 11455 |
+| 3792 | 10.1 | 97.2 | 1301 | 10698 |
+| 3983 | 9.5 | 97.4 | 1361 | 6804 |
