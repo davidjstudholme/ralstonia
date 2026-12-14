@@ -42,3 +42,7 @@ These are separate projects. Shared strain identifiers do not establish sequence
 - [August 2026 genome census, phylogenomic figures and additional metadata inventories](GENOME_CENSUS_2026.md)
 - [Taxonomy and nomenclature, with classification diagrams](TAXONOMY_NOTES.md)
 - [NCPPB Ralstonia syzygii genome resources](RALSTONIA_SYZYGII_GENOMES.md)
+
+---
+
+[David J. Studholme](https://github.com/davidjstudholme) · [Research catalogue](https://github.com/davidjstudholme/davidjstudholme/blob/main/RESEARCH_CATALOGUE.md)
